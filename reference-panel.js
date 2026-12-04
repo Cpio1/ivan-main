@@ -17,7 +17,7 @@
   var root = null;
   var expanded = false;
 
-  var STROKE = 'stroke="#000" stroke-width="1.5" fill="none"';
+  var STROKE = 'stroke="#000" stroke-width="1.5" fill="none" vector-effect="non-scaling-stroke"';
   var DASH = 'stroke-dasharray="5 4"';
   var LBL = 'font-family="Times New Roman,Times,serif" font-style="italic" font-size="18" fill="#000"';
   var NUM = 'font-family="Times New Roman,Times,serif" fill="#000"';
@@ -32,9 +32,11 @@
   var EQ = '<span class="refp-eq">=</span>';
   var PI = "&pi;";
 
+  // Figures are drawn in a w x h coordinate space and shown at 80% of it.
+  var FIG_SCALE = 0.8;
   function svg(w, h, body) {
     return (
-      '<svg class="refp-fig" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + " " + h +
+      '<svg class="refp-fig" width="' + Math.round(w * FIG_SCALE) + '" height="' + Math.round(h * FIG_SCALE) + '" viewBox="0 0 ' + w + " " + h +
       '" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' + body + "</svg>"
     );
   }
@@ -207,11 +209,14 @@
     var style = document.createElement("style");
     style.id = "refp-styles";
     style.textContent = [
-      "#refp-root{position:fixed;right:0;top:0;bottom:0;width:40%;z-index:2147482000;",
+      "#refp-root{position:fixed;right:0;top:0;bottom:0;width:34%;max-width:460px;z-index:2147482000;",
       "display:none;flex-direction:column;background:#fff;border-left:1px solid #b5b5b5;",
       "box-sizing:border-box;}",
       "#refp-root.refp-open{display:flex;}",
-      "#refp-root.refp-expanded{width:100%;border-left:none;}",
+      "#refp-root.refp-expanded{width:100%;max-width:none;border-left:none;}",
+      "@media (max-width:1100px){#refp-root{width:45%;}}",
+      "@media (max-width:760px){#refp-root{width:70%;}}",
+      "@media (max-width:480px){#refp-root{width:100%;max-width:none;border-left:none;}}",
 
       "#refp-header{flex:0 0 auto;height:44px;background:#1a1a1a;color:#fff;display:flex;",
       "align-items:center;justify-content:space-between;padding:0 10px 0 16px;user-select:none;}",
@@ -221,18 +226,18 @@
       "display:flex;align-items:center;justify-content:center;line-height:0;}",
 
       "#refp-body{flex:1 1 auto;min-height:0;overflow-y:scroll;overscroll-behavior:contain;",
-      "padding:24px 20px 28px;color:#000;font-family:'Times New Roman',Times,serif;}",
+      "padding:20px 10px 24px;color:#000;font-family:'Times New Roman',Times,serif;}",
       "#refp-body::-webkit-scrollbar{width:12px;}",
       "#refp-body::-webkit-scrollbar-track{background:#f1f1f1;}",
       "#refp-body::-webkit-scrollbar-thumb{background:#c1c1c1;border:2px solid #f1f1f1;border-radius:6px;}",
       "#refp-body::-webkit-scrollbar-thumb:hover{background:#a8a8a8;}",
 
-      ".refp-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;row-gap:28px;",
+      ".refp-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:8px;row-gap:20px;",
       "max-width:520px;margin:0 auto;}",
       ".refp-cell{display:flex;flex-direction:column;align-items:center;}",
-      ".refp-figbox{height:140px;display:flex;align-items:center;justify-content:center;}",
+      ".refp-figbox{height:110px;display:flex;align-items:center;justify-content:center;}",
       ".refp-fig{display:block;max-width:100%;height:auto;overflow:visible;}",
-      ".refp-formula{margin-top:8px;font-size:19px;line-height:1.5;text-align:center;white-space:nowrap;}",
+      ".refp-formula{margin-top:6px;font-size:17px;line-height:1.5;text-align:center;white-space:nowrap;}",
       ".refp-formula i{font-style:italic;}",
       ".refp-formula sup{font-size:.7em;line-height:0;}",
       ".refp-eq{margin:0 .3em;}",
@@ -240,7 +245,7 @@
       "font-size:.85em;line-height:1.15;margin:0 .12em;}",
       ".refp-den{border-top:1px solid #000;padding:0 .15em;}",
       ".refp-special{justify-content:flex-end;}",
-      ".refp-caption{grid-column:1 / span 2;text-align:center;font-size:19px;margin-top:-16px;}",
+      ".refp-caption{grid-column:1 / span 2;text-align:center;font-size:17px;font-weight:700;margin-top:-12px;}",
 
       ".refp-notes{max-width:520px;margin:32px auto 0;font-size:18px;line-height:1.4;}",
       ".refp-notes p{margin:0 0 10px;}",
