@@ -34,9 +34,9 @@ const p = [
   {
     id: 2,
     type: "mcq",
-    text: "In her recent analysis, Dr. Nguyen argues that the productivity of workers improves when they feel a sense of ownership over their tasks; however, she also notes that managers often find it challenging to foster such an environment without imposing too many ____ rules.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["restrictive", "flamboyant", "extraneous", "casual"]
+    text: "Most Native languages belong to language families, or groups of languages whose structural and lexical correspondence likely derives from their descent from a single language spoken long ago. A minority—such as Karuk, which is spoken in Northern California, and Haida, which is spoken in Alaska—are isolates, having no demonstrable genealogical relationship to other languages. [u]Yet Karuk and Haida, like all isolates, are potentially remnants of families whose other members vanished before the historical record could attest to them, perhaps through the geographical expansion of extant families.[/u]",
+    question: "Which choice best describes the function of the underlined sentence in the text as a whole?",
+    choices: ["It suggests that the ancestral languages of both Karuk and Haida were likely isolates that replaced nonisolate languages through geographic expansion in the distant past.", "It proposes that the distinction made between present-day nonisolate languages and isolates like Karuk and Haida may not have been applicable in the distant past.", "It implies that a nonisolate language may have influenced both Karuk and Haida to such a degree that their relationship to their former families is no longer discernible.", "It asserts that the historical record tends to overrepresent nonisolate languages relative to isolates, such that the origins of Karuk and Haida are obscure to scholars in the present day."]
   },
   {
     id: 3,
@@ -48,9 +48,9 @@ const p = [
   {
     id: 4,
     type: "mcq",
-    text: "According to a team of conservation biologists, reintroducing wolves into certain habitats can restore ecological balance by keeping deer and elk populations in check. Without these predators, overgrazing can occur, leading to ____ damage of vegetation.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["minimal", "widespread", "unpredictable", "beneficial"]
+    text: "The following text is adapted from Mark Twain's 1876 novel The Adventures of Tom Sawyer. Aunt Polly is having dinner with Tom, her mischievous young nephew.\n\nAunt Polly asked [Tom] questions that were full of guile, and very deep—for she wanted to trap him into damaging revealments. Like many other simple-hearted souls, it was her pet vanity to believe she was endowed with a talent for dark and mysterious diplomacy, and she loved to contemplate her most transparent devices as marvels of low cunning.",
+    question: "Which choice best describes how Aunt Polly is presented in the text?",
+    choices: ["The narrator gently makes fun of Aunt Polly's mistaken confidence in her subtlety.", "The narrator humorously exaggerates Aunt Polly's view of herself as an intellectual.", "The narrator characterizes Aunt Polly as being excessively nosy about other people's private lives.", "The narrator emphasizes Aunt Polly's well-meaning motivations even in cases where she acts impolitely."]
   },
   {
     id: 5,
@@ -139,9 +139,9 @@ const p = [
   {
     id: 17,
     type: "mcq",
-    text: "When launching a startup, founders often discover that initial enthusiasm must be followed by consistent planning and data analysis. Without a solid strategy, early excitement can quickly turn into ____ as unforeseen challenges arise.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["momentum", "skepticism", "unbridled success", "frugality"]
+    text: "While researching a topic, a student has taken the following notes:\n• Gianluigi Fogli is an Italian particle physicist.\n• Particle physicists study subatomic particles.\n• Neutrinos are some of the least understood subatomic particles.\n• Neutrinos were first discovered in the mid-twentieth century.\n• Fogli is known for his research on neutrino oscillations.",
+    question: "The student wants to provide an example of a particle physicist whose research focuses on neutrinos. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    choices: ["Neutrinos are a type of subatomic particle that particle physicists are still trying to understand.", "Particle physicist Gianluigi Fogli is known for his research on neutrino oscillations.", "The research done on neutrino oscillations exemplifies the work particle physicists do to advance our understanding of subatomic particles.", "By studying neutrino oscillations—to name just one example—particle physicists can learn more about neutrinos."]
   },
   {
     id: 18,
@@ -153,9 +153,9 @@ const p = [
   {
     id: 19,
     type: "mcq",
-    text: "While analyzing Renaissance art, historians recognized that patronage by wealthy families could influence an artist’s style and subject matter. Such funding was crucial, but it could also be a constraint if the sponsor demanded ____ depictions rather than innovative work.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["traditional", "enigmatic", "unorthodox", "unbounded"]
+    text: "Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms that make use of extensive collections of data about individuals' behavior to generate highly personalized advertisements in real time. In a recent survey of college students' attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people's). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ____",
+    question: "Which choice most logically completes the text?",
+    choices: ["the potential drawbacks of AI marketing technology influence respondents' attitudes more than do the potential benefits of that technology.", "respondents have little concern about the collection and use of personal data in the abstract but are uncomfortable with their own data being collected and used.", "respondents' attitudes toward AI marketing technology in general may be a result of the respondents having a limited understanding of how that technology works.", "the college students included in the survey may not be representative of the general population with regard to attitudes toward AI marketing technology."]
   },
   {
     id: 20,
@@ -167,9 +167,9 @@ const p = [
   {
     id: 21,
     type: "mcq",
-    text: "When the novel was first published, critics praised its inventive structure but lamented its lack of character development. The main protagonist, while central to the plot, was deemed ____ compared to the vibrantly portrayed supporting cast.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["dynamic", "underdeveloped", "omnipresent", "sophisticated"]
+    text: "While researching a topic, a student has taken the following notes:\n• According to researcher Muhammad Rayyan Fazal, \"geothermal electric energy...[is] capable of producing more energy per megawatt per year as compared to similar capacity solar and wind power systems.\"\n• Geothermal power plants typically employ dry steam systems, flash steam systems, or binary cycle systems to produce electricity from high-temperature geothermal fluid.\n• The Pamukoren geothermal power plant in Turkey uses a binary cycle system.\n• Fazal says that binary cycle systems \"pump 100% geothermal fluid back to the injection well, hence offering the least environmental impact with little or no emissions.\"",
+    question: "The student wants to use a quotation from Fazal to explain an advantage of the geothermal system at the Pamukoren plant. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    choices: ["The Pamukoren plant uses a binary cycle system to produce electricity; in this type of geothermal system, fluid is pumped \"back to the injection well,\" Fazal explains.", "Compared with dry steam systems and flash steam systems, the binary cycle system used at the Pamukoren plant is \"capable of producing more energy per megawatt per year,\" Fazal notes.", "According to Fazal, because it uses high-temperature geothermal fluid to produce electricity, the system used at the Pamukoren plant results in \"little or no emissions,\" making it environmentally friendly.", "Since they return all geothermal fluid to the injection well, binary cycle systems—such as the one at the Pamukoren plant—produce \"the least environmental impact,\" according to Fazal."]
   },
   {
     id: 22,
@@ -188,9 +188,9 @@ const p = [
   {
     id: 24,
     type: "mcq",
-    text: "Interviews with local residents revealed how the new highway project improved commuting times but also led to the demolition of several historic buildings. Such progress often comes at the cost of ____ cultural landmarks, igniting debates on city planning priorities.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["preserving", "renovating", "replicating", "sacrificing"]
+    text: "While researching a topic, a student has taken the following notes:\n• The \"Four Asian Tigers\" (South Korea, Taiwan, Hong Kong, Singapore) all experienced tremendous economic growth in the late 20th century.\n• Each eschewed the pure laissez-faire approach of classical economic models and instead embraced some degree of government intervention.\n• The South Korean and Taiwanese governments focused on spurring domestic manufacturing and technology.\n• Leaders enacted policies to help South Korean and Taiwanese companies compete internationally.\n• The Hong Kong and Singaporean governments worked to attract investment from international companies.\n• Leaders enacted policies to establish Hong Kong and Singapore as hubs of international trade and finance.",
+    question: "The student wants to contrast South Korea's approach to economic development in the late 20th century with Singapore's. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    choices: ["Unlike in South Korea, where leaders eschewed classical economic models, Singapore's leaders intervened in the economy, using policies to establish the country as a hub of international trade and finance.", "In South Korea, the government focused on spurring domestic manufacturing and technology, whereas in Singapore, the government chose a pure laissez-faire approach.", "In contrast to South Korea, whose government focused on helping domestic companies in all sectors, Singapore focused on boosting manufacturing and technology specifically.", "While South Korea's leaders focused on supporting their own companies against international competition, Singapore's worked to bring international investment to Singapore."]
   },
   {
     id: 25,
@@ -202,9 +202,9 @@ const p = [
   {
     id: 26,
     type: "mcq",
-    text: "Art restorers working on centuries-old frescoes must balance historical accuracy with modern preservation techniques. The greatest challenge is applying new materials carefully to avoid ____ the original colors and textures.",
-    question: "Which choice completes the text with the most logical and precise word or phrase?",
-    choices: ["revitalizing", "obscuring", "complementing", "illuminating"]
+    text: "Cosmologists have long sought to map the universe's large-scale structure to better understand its evolution. The Dark Energy Spectroscopic Instrument (DESI) project has furthered this endeavor through both the increasing precision of its ____ and the vast scope of its observations, which have captured data from nearly 15 million celestial objects beyond our galaxy.",
+    question: "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    choices: ["measurements;", "measurements,", "measurements", "measurements:"]
   },
   {
     id: 27,
@@ -464,7 +464,7 @@ const p = [
 									children: null === (e = p[A
                                                 ]) || void 0 === e ? void 0 : e.text.split("____").map((e, t, s) => (0, i.jsxs)("span",
                                                 {
-										children: [e, t < s.length - 1 && (0, i.jsx)("span",
+										children: [e.split("\n").map((n, b) => [b ? (0, i.jsx)("br", {}, "b" + b) : null, n.split(/\[u\]|\[\/u\]/).map((u, k) => k % 2 ? (0, i.jsx)("span", { style: { textDecoration: "underline" }, children: u }, b + "-" + k) : u)]), t < s.length - 1 && (0, i.jsx)("span",
                                                         {
 											className: "border-b-1 border-black inline-block w-14 align-baseline"
                                                         })
