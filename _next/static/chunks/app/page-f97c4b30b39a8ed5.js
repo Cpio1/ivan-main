@@ -7,7 +7,7 @@
 			"use strict";a.d(t, {
 				w: () => r
 			});
-			let s = ["Ivan Ivanov", "Omirzak Assyl", "Ali Baibarakov", "Gulnaz Bauyrzhan", "Aizhamal Konushbaeva", "Gaukhar Nurmamatova"];
+			let s = ["Ivan Ivanov"];
 
 			function r(e, t) {
 				if(!e || !t) return !1;
